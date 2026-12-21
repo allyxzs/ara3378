@@ -1,0 +1,10 @@
+name: ara3378
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Money Math Challenge Generator — generates deterministic budgets and change challenges with score, time budget and a seed target (ARA 3378, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3378:
+    main: src/main.cr
